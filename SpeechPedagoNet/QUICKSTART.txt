@@ -1,0 +1,37 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║              SpeechPedagoNet v1.0 — QUICK START                     ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+  ➤ A sample dataset (300 conversations) is already included so you can
+    run the pipeline IMMEDIATELY without any download.
+
+
+  THREE WAYS TO RUN:
+  ──────────────────
+
+  1. EASIEST (Windows):
+     Double-click  run.bat
+
+  2. VS CODE:
+     - Open this folder in VS Code
+     - Press F5 (uses .vscode/launch.json)
+
+  3. TERMINAL:
+     > pip install -r requirements.txt
+     > python main.py
+
+
+  FOR FULL RESEARCH RESULTS:
+  ──────────────────────────
+  Replace dataset/train.csv with the full Kaggle dataset:
+  https://www.kaggle.com/datasets/thedevastator/multi-language-dialogue-dataset-for-gpt-4
+
+
+  WHAT YOU GET:
+  ─────────────
+  ✓ 14 publication-quality graphs (in outputs/)
+  ✓ 3 numerical tables (in outputs/)
+  ✓ Full console report with metrics
+
+
+  See README.md for complete documentation.
